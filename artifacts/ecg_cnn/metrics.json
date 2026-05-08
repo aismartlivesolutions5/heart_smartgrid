@@ -1,0 +1,269 @@
+{
+  "dataset_shape": [
+    416,
+    12,
+    1000
+  ],
+  "train_size": 291,
+  "val_size": 62,
+  "test_size": 63,
+  "device": "cpu",
+  "epochs_requested": 30,
+  "best_epoch": 5,
+  "early_stopping_patience": 6,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "label_columns": [
+    "mi",
+    "arrhythmia",
+    "heart_failure_pattern_proxy",
+    "critical_rhythm_proxy",
+    "normal"
+  ],
+  "thresholds": [
+    0.8000000000000002,
+    0.45000000000000007,
+    0.7000000000000002,
+    0.8000000000000002,
+    0.30000000000000004
+  ],
+  "train_positive_counts": {
+    "mi": 111,
+    "arrhythmia": 148,
+    "heart_failure_pattern_proxy": 88,
+    "critical_rhythm_proxy": 11,
+    "normal": 65
+  },
+  "val_positive_counts": {
+    "mi": 23,
+    "arrhythmia": 25,
+    "heart_failure_pattern_proxy": 21,
+    "critical_rhythm_proxy": 3,
+    "normal": 18
+  },
+  "test_positive_counts": {
+    "mi": 24,
+    "arrhythmia": 27,
+    "heart_failure_pattern_proxy": 19,
+    "critical_rhythm_proxy": 2,
+    "normal": 17
+  },
+  "pos_weight": [
+    1.6216216087341309,
+    0.9662162065505981,
+    2.3068182468414307,
+    25.454545974731445,
+    3.4769229888916016
+  ],
+  "final_val_loss": 0.783111164646764,
+  "final_test_loss": 0.7511081042743865,
+  "final_val_metrics": {
+    "subset_accuracy": 0.3709677419354839,
+    "macro_f1": 0.7415774131413327,
+    "per_label": {
+      "mi": {
+        "threshold": 0.8000000000000002,
+        "positive_truth": 23,
+        "positive_predictions": 23,
+        "accuracy": 0.8387096774193549,
+        "precision": 0.782608695652174,
+        "recall": 0.782608695652174,
+        "f1": 0.782608695652174,
+        "confusion_matrix": [
+          [
+            34,
+            5
+          ],
+          [
+            5,
+            18
+          ]
+        ]
+      },
+      "arrhythmia": {
+        "threshold": 0.45000000000000007,
+        "positive_truth": 25,
+        "positive_predictions": 42,
+        "accuracy": 0.5967741935483871,
+        "precision": 0.5,
+        "recall": 0.84,
+        "f1": 0.6268656716417911,
+        "confusion_matrix": [
+          [
+            16,
+            21
+          ],
+          [
+            4,
+            21
+          ]
+        ]
+      },
+      "heart_failure_pattern_proxy": {
+        "threshold": 0.7000000000000002,
+        "positive_truth": 21,
+        "positive_predictions": 24,
+        "accuracy": 0.8225806451612904,
+        "precision": 0.7083333333333334,
+        "recall": 0.8095238095238095,
+        "f1": 0.7555555555555555,
+        "confusion_matrix": [
+          [
+            34,
+            7
+          ],
+          [
+            4,
+            17
+          ]
+        ]
+      },
+      "critical_rhythm_proxy": {
+        "threshold": 0.8000000000000002,
+        "positive_truth": 3,
+        "positive_predictions": 2,
+        "accuracy": 0.9838709677419355,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "confusion_matrix": [
+          [
+            59,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "normal": {
+        "threshold": 0.30000000000000004,
+        "positive_truth": 18,
+        "positive_predictions": 17,
+        "accuracy": 0.8548387096774194,
+        "precision": 0.7647058823529411,
+        "recall": 0.7222222222222222,
+        "f1": 0.7428571428571429,
+        "confusion_matrix": [
+          [
+            40,
+            4
+          ],
+          [
+            5,
+            13
+          ]
+        ]
+      }
+    }
+  },
+  "final_test_metrics": {
+    "subset_accuracy": 0.36507936507936506,
+    "macro_f1": 0.569615628440826,
+    "per_label": {
+      "mi": {
+        "threshold": 0.8000000000000002,
+        "positive_truth": 24,
+        "positive_predictions": 24,
+        "accuracy": 0.8095238095238095,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "confusion_matrix": [
+          [
+            33,
+            6
+          ],
+          [
+            6,
+            18
+          ]
+        ]
+      },
+      "arrhythmia": {
+        "threshold": 0.45000000000000007,
+        "positive_truth": 27,
+        "positive_predictions": 41,
+        "accuracy": 0.5873015873015873,
+        "precision": 0.5121951219512195,
+        "recall": 0.7777777777777778,
+        "f1": 0.6176470588235294,
+        "confusion_matrix": [
+          [
+            16,
+            20
+          ],
+          [
+            6,
+            21
+          ]
+        ]
+      },
+      "heart_failure_pattern_proxy": {
+        "threshold": 0.7000000000000002,
+        "positive_truth": 19,
+        "positive_predictions": 24,
+        "accuracy": 0.7619047619047619,
+        "precision": 0.5833333333333334,
+        "recall": 0.7368421052631579,
+        "f1": 0.6511627906976745,
+        "confusion_matrix": [
+          [
+            34,
+            10
+          ],
+          [
+            5,
+            14
+          ]
+        ]
+      },
+      "critical_rhythm_proxy": {
+        "threshold": 0.8000000000000002,
+        "positive_truth": 2,
+        "positive_predictions": 3,
+        "accuracy": 0.9206349206349206,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "confusion_matrix": [
+          [
+            58,
+            3
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "normal": {
+        "threshold": 0.30000000000000004,
+        "positive_truth": 17,
+        "positive_predictions": 24,
+        "accuracy": 0.8888888888888888,
+        "precision": 0.7083333333333334,
+        "recall": 1.0,
+        "f1": 0.8292682926829268,
+        "confusion_matrix": [
+          [
+            39,
+            7
+          ],
+          [
+            0,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "best_val_macro_f1": 0.7415774131413327,
+  "warnings": {
+    "sparse_labels": [
+      "critical_rhythm_proxy"
+    ],
+    "note": "Sparse labels, especially critical_rhythm_proxy, remain exploratory. The trainer is fixed, but tiny labels are still tiny labels."
+  }
+}

@@ -1,0 +1,42 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+uploads/*
+storage/sqlite/*.db
+storage/logs/*
+
+# Large binary / data files
+*.zip
+*.xlsx
+*.dat
+*.hea
+*.pt
+*.joblib
+*.npy
+*.sqlite3
+
+# Training artifacts and datasets
+archive/
+catboost_info/
+ptbxl_preprocessed/
+ptbxl_preprocessed_200/
+ptbxl_subset/
+ptbxl_subset_200/
+ptbxl_rhythm_enriched_subset/
+ptbxl_rhythm_enriched_subset_exact/
+ptbxl_rhythm_enriched_subset_fixed/
+ecg_multilabel_cnn_artifacts/
+ecg_multilabel_cnn_exact_artifacts/
+ecg_multilabel_cnn_fixed_artifacts/
+ecg_small_cnn_artifacts/
+ecg_small_cnn_artifacts_200/
+
+# Backup / scratch directories
+backup_ui_patient_patch/
+
+.DS_Store
+Thumbs.db

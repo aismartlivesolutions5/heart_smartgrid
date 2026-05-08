@@ -1,0 +1,13 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+
+*.pt binary
+*.joblib binary
+*.npy binary
+*.sqlite3 binary
+*.dat binary

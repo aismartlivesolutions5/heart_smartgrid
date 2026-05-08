@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+numpy
+pandas
+scikit-learn
+joblib
+torch
+wfdb
+openpyxl
+plotly
+pydantic
+groq

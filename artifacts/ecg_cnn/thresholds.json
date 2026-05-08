@@ -1,0 +1,13 @@
+﻿{
+  "model_type": "ecg_multilabel_cnn",
+  "threshold_policy": "Default sigmoid probability threshold. Used for demo/supportive ECG pattern detection only.",
+  "default_threshold": 0.5,
+  "label_thresholds": {
+    "mi": 0.5,
+    "arrhythmia": 0.5,
+    "heart_failure_pattern_proxy": 0.5,
+    "critical_rhythm_proxy": 0.5,
+    "normal": 0.5
+  },
+  "clinical_note": "CNN output is supportive only. Final STEMI screening uses clinical ST-elevation rule engine and hub cardiologist review."
+}
